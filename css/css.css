@@ -1,0 +1,87 @@
+* {
+             
+            margin: 0;
+            padding: 0;
+        }
+        .main-header{
+            text-align: center;
+            margin: 20px auto;
+            padding: 10px auto;
+            max-width: 600px;
+        }
+        .header-title{
+            
+        }
+         .hero-section {
+            background-color: #ffffff;
+            border: 3px solid #ffcc00;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px  auto;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .hero-avatar{
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 15px auto;
+            border-radius: 10px;
+        }
+        .link-fb {
+            color: #0866FF; /* สีฟ้า Facebook */
+            text-decoration: none;
+            font-size: 50px;
+           
+        }
+        .link-fb:hover {
+            text-decoration: underline; /* ให้มีเส้นใต้ตอนเอาเมาส์ไปชี้ */
+            
+        }
+        ol{
+            list-style-type: disc;
+            list-style-position: inside; 
+        }
+
+
+
+      /* หน้า 2 */
+
+     .profile-container {
+    display: flex;
+    align-items: center; /* จัดให้อยู่กึ่งกลางแนวตั้ง */
+    gap: 20px;           /* ระยะห่างระหว่างรูปกับข้อความ */
+    
+    padding: 10px;
+    background-color: #045570;
+    border: 3px solid #0866FF;
+    
+    background: #004d66; 
+    
+    /* หัวใจหลักของความนูน: ใส่ขอบมนและเงา */
+    border-radius: 15px; 
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3),     /* เงาเข้มด้านล่างขวา */
+                -5px -5px 15px rgba(255, 255, 255, 0.05); /* เงาสว่างด้านบนซ้าย (Soft Highlight) */
+    
+    border: 1px solid rgba(255, 255, 255, 0.1); /* ขอบบางๆ ช่วยให้ดูเนียนขึ้น */
+    margin: 20px 0;
+}
+
+/* กำหนดขนาดรูปภาพตามต้องการ */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px; /* ใส่ขอบมน (ถ้าชอบ) */
+}
+
+/* จัดการระยะห่างของข้อความ */
+.profile-content h2 {
+    margin: 0 0 10px 0;
+}
+
+.profile-content p {
+    margin: 0;
+}
