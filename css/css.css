@@ -1,87 +1,196 @@
+@font-face {
+  font-family: 'MySans'; /* ตั้งชื่อเล่นให้ฟอนต์ (ชื่ออะไรก็ได้) */
+  src: url('fonts/my-sans-serif.ttf') format('truetype'); /* เช็กชื่อไฟล์ให้ตรงเป๊ะ */
+  font-weight: normal;
+  font-style: normal;
+}
+
 * {
-             
-            margin: 0;
-            padding: 0;
-        }
-        .main-header{
-            text-align: center;
-            margin: 20px auto;
-            padding: 10px auto;
-            max-width: 600px;
-        }
-        .header-title{
-            
-        }
-         .hero-section {
-            background-color: #ffffff;
-            border: 3px solid #ffcc00;
-            border-radius: 15px;
-            padding: 20px;
-            margin: 20px  auto;
-            max-width: 600px;
-            text-align: center;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* จะช่วยให้คุมขนาดง่ายขึ้น */
+}
 
-        .hero-avatar{
-            max-width: 100%;
-            height: auto;
-            display: block;
-            margin: 15px auto;
-            border-radius: 10px;
-        }
-        .link-fb {
-            color: #0866FF; /* สีฟ้า Facebook */
-            text-decoration: none;
-            font-size: 50px;
-           
-        }
-        .link-fb:hover {
-            text-decoration: underline; /* ให้มีเส้นใต้ตอนเอาเมาส์ไปชี้ */
-            
-        }
-        ol{
-            list-style-type: disc;
-            list-style-position: inside; 
-        }
+/*  พื้นหลังเว็บเป็นสีดำ */
+body {
+  background-color: black;
+}
 
 
+div {
+  background-color: transparent;
+}
 
-      /* หน้า 2 */
 
-     .profile-container {
-    display: flex;
-    align-items: center; /* จัดให้อยู่กึ่งกลางแนวตั้ง */
-    gap: 20px;           /* ระยะห่างระหว่างรูปกับข้อความ */
-    
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "MySans", sans-serif;
+  line-height: 1.2;
+  margin-bottom: 0.5em;
+  color: whitesmoke;
+}
+p{
+    font-family: "MySans", sans-serif;
+  line-height: 1.2;
+  margin-bottom: 0.5em;
+  color: whitesmoke;
+}
+.main-header {
+  text-align: center;
+  margin: 20px auto;
+  padding: 10px auto;
+  max-width: 600px;
+}
+.header-title {
+}
+.hero-section {
+  background-color: #ffffff;
+  border: 3px solid #ffcc00;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.hero-avatar {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 15px auto;
+  border-radius: 10px;
+}
+.link-fb {
+  color: #0866ff; /* สีฟ้า Facebook */
+  text-decoration: none;
+  font-size: 50px;
+}
+.link-fb:hover {
+  text-decoration: underline; /* ให้มีเส้นใต้ตอนเอาเมาส์ไปชี้ */
+}
+ol {
+  list-style-type: disc;
+  list-style-position: inside;
+}
+
+/* หน้า 2 */
+
+.menu{
     padding: 10px;
-    background-color: #045570;
-    border: 3px solid #0866FF;
-    
-    background: #004d66; 
-    
-    /* หัวใจหลักของความนูน: ใส่ขอบมนและเงา */
-    border-radius: 15px; 
-    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3),     /* เงาเข้มด้านล่างขวา */
-                -5px -5px 15px rgba(255, 255, 255, 0.05); /* เงาสว่างด้านบนซ้าย (Soft Highlight) */
-    
-    border: 1px solid rgba(255, 255, 255, 0.1); /* ขอบบางๆ ช่วยให้ดูเนียนขึ้น */
-    margin: 20px 0;
+}
+
+.profile-container {
+  display: flex;
+  align-items: center; /* จัดให้อยู่กึ่งกลางแนวตั้ง */
+  gap: 20px; /* ระยะห่างระหว่างรูปกับข้อความ */
+
+  padding: 10px;
+  background: linear-gradient(to top left, black 20%, #4b0000 70%, #8b0000);
+  
+
+  /* ความนูน: ใส่ขอบมนและเงา */
+  
+  box-shadow:
+    10px 10px 20px rgba(0, 0, 0, 0.3),
+    /* เงาเข้มด้านล่างขวา */ -5px -5px 15px rgba(255, 255, 255, 0.05); /* เงาสว่างด้านบนซ้าย (Soft Highlight) */
+
+  border: 1px solid rgba(255, 255, 255, 0.1); /* ขอบบางๆ ช่วยให้ดูเนียนขึ้น */
+  margin: 0px auto;
+  height: 700px;
 }
 
 /* กำหนดขนาดรูปภาพตามต้องการ */
 .profile-img {
-    width: 150px;
-    height: 150px;
-    object-fit: cover;
-    border-radius: 8px; /* ใส่ขอบมน (ถ้าชอบ) */
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px; /* ใส่ขอบมน (ถ้าชอบ) */
 }
 
-/* จัดการระยะห่างของข้อความ */
-.profile-content h2 {
-    margin: 0 0 10px 0;
+.profile-content{
+    background-color: none;
+    background: none;
+}
+
+.myFavorite {
+  display: flex;
+  align-items: center; /* จัดให้อยู่กึ่งกลางแนวตั้ง */
+  gap: 20px; /* ระยะห่างระหว่างรูปกับข้อความ */
+
+  padding: 10px;
+  background-color: #045570;
+  border: 3px solid #0866ff;
+
+  background: #004d66;
+
+  /* หัวใจหลักของความนูน: ใส่ขอบมนและเงา */
+  border-radius: 15px;
+  box-shadow:
+    10px 10px 20px rgba(0, 0, 0, 0.3),
+    /* เงาเข้มด้านล่างขวา */ -5px -5px 15px rgba(255, 255, 255, 0.05); /* เงาสว่างด้านบนซ้าย (Soft Highlight) */
+
+  border: 1px solid rgba(255, 255, 255, 0.1); /* ขอบบางๆ ช่วยให้ดูเนียนขึ้น */
+  margin: 20px 10px;/
 }
 
 .profile-content p {
-    margin: 0;
+  margin: 0;
 }
+
+
+/*หน้า 3 ตาราง*/
+
+.boxtable{
+  
+  border: 3px solid #ffffff;
+  width: 1000px;
+  height: 1250px;
+  color: beige;
+  background-color: #045570;
+  margin: 50px auto;
+  
+  padding: 20px 10px;
+  
+  
+
+  
+ 
+  
+}
+
+.nametable{
+  font-size: 100px;
+}
+
+.alltable{
+  margin: auto auto;
+  width: 100%;
+  height: 90%;
+  color: floralwhite;
+  text-align: center;
+  table-layout: fixed;
+  border-radius: 15px;
+
+  
+  
+}
+
+.thead{
+  height: 50px;
+  background-color: rgba(1, 20, 24, 0.479); /* ใส่ความโปร่งแสงให้เห็นสนามลางๆ */
+  border: 3px solid #ffffff;
+}
+
+
+   
+  
+
+
+
+
+
